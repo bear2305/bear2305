@@ -1,4 +1,4 @@
-I'm👋 Hi, I’m Banahene Emmanuel Adamnor -2425402521 @bear2305
+👋 Hi, I’m Banahene Emmanuel Adamnor -2425402521 @bear2305
 Diploma In Computer Science @ GCTU
 <!-- 👀v I’m interested in...,mm
 - 🌱 I’m currently learning ....
